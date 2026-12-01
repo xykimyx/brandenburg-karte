@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Die Glocken von Zelsow",
+    "location": "Zelsow · Uckermark",
+    "category": "Sage",
+    "description": "Ein verschwundenes Dorf, drei Glocken und eine geheimnisvolle Stimme aus dem Wasser.",
+    "coordinates": [
+      53.3,
+      13.95
+    ],
+    "link": "https://brandenburgsdunklegeheimnisse.de/folge-1-glocken-von-zelsow.html"
+  },
+  {
+    "title": "Das Hoawief",
+    "location": "Brüssow · Uckermark",
+    "category": "Sage",
+    "description": "Eine alte Wirtschafterin, ein schwerer Schlüsselbund und ein Geist, der keine Ruhe findet.",
+    "coordinates": [
+      53.4,
+      14.13
+    ],
+    "link": "https://brandenburgsdunklegeheimnisse.de/folge-2-das-hoawief.html"
+  },
+  {
+    "title": "Der Teufelssee",
+    "location": "Ravensberge · Potsdam-Mittelmark",
+    "category": "Sage & Natur",
+    "description": "Ein geheimnisvoller Waldsee, um den sich eine alte Geschichte von einem Mönch und dem Teufel rankt.",
+    "coordinates": [
+      52.29,
+      12.87
+    ],
+    "link": "https://brandenburgsdunklegeheimnisse.de/folge-3-teufelssee.html"
+  },
+  {
+    "title": "Der Wassermann vom Spreewald",
+    "location": "Raddusch · Spreewald",
+    "category": "Sage",
+    "description": "Der geheimnisvolle Wassermann soll in den Fließen des Spreewaldes leben und Menschen in sein Reich locken.",
+    "coordinates": [
+      51.826,
+      14.014
+    ],
+    "link": "https://brandenburgsdunklegeheimnisse.de/folge-4-wassermann.html"
+  },
+  {
+    "title": "Das Brieselanger Licht",
+    "location": "Brieselang · Havelland",
+    "category": "Sage",
+    "description": "Ein geheimnisvolles Licht soll seit Jahrzehnten im Brieselanger Forst auftauchen. Spuk, Sage oder doch eine natürliche Erklärung?",
+    "coordinates": [
+      52.585,
+      13.009
+    ],
+    "link": "https://brandenburgsdunklegeheimnisse.de/folge-5-brieselanger-licht.html"
+  },
+  {
+    "title": "Die Mumie von Kampehl",
+    "location": "Kampehl · Ostprignitz-Ruppin",
+    "category": "Sage",
+    "description": "Fluch, Sage oder natürliche Mumifizierung?",
+    "coordinates": [
+      52.865,
+      12.4582
+    ],
+    "link": "https://brandenburgsdunklegeheimnisse.de/folge-6-mumie-kampehl.html"
+  }
+]
