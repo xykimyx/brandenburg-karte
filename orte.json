@@ -8,7 +8,7 @@
       53.3,
       13.95
     ],
-    "link": "https://brandenburgsdunklegeheimnisse.de/folge-1-glocken-von-zelsow.html"
+    "link": "https://brandenburgsdunklegeheimnisse.de/2026/08/06/die-glocken-von-zelsow/"
   },
   {
     "title": "Das Hoawief",
@@ -19,7 +19,7 @@
       53.4,
       14.13
     ],
-    "link": "https://brandenburgsdunklegeheimnisse.de/folge-2-das-hoawief.html"
+    "link": "https://brandenburgsdunklegeheimnisse.de/2026/08/20/das-hoawief/"
   },
   {
     "title": "Der Teufelssee",
@@ -30,7 +30,7 @@
       52.29,
       12.87
     ],
-    "link": "https://brandenburgsdunklegeheimnisse.de/folge-3-teufelssee.html"
+    "link": "https://brandenburgsdunklegeheimnisse.de/2026/08/27/der-teufelssee/"
   },
   {
     "title": "Der Wassermann vom Spreewald",
@@ -41,7 +41,7 @@
       51.826,
       14.014
     ],
-    "link": "https://brandenburgsdunklegeheimnisse.de/folge-4-wassermann.html"
+    "link": "https://brandenburgsdunklegeheimnisse.de/2026/09/03/der-wassermann-vom-spreewald/"
   },
   {
     "title": "Das Brieselanger Licht",
@@ -52,7 +52,7 @@
       52.585,
       13.009
     ],
-    "link": "https://brandenburgsdunklegeheimnisse.de/folge-5-brieselanger-licht.html"
+    "link": "https://brandenburgsdunklegeheimnisse.de/2026/09/24/das-brieselanger-licht/"
   },
   {
     "title": "Die Mumie von Kampehl",
@@ -63,6 +63,17 @@
       52.865,
       12.4582
     ],
-    "link": "https://brandenburgsdunklegeheimnisse.de/folge-6-mumie-kampehl.html"
+    "link": "https://brandenburgsdunklegeheimnisse.de/2026/10/08/die-mumie-von-kampehl/"
+   },
+  {
+    "title": "Die Weiße Frau",
+    "location": "Berliner Schloss · Berlin",
+    "category": "Sage",
+    "description": "Eine geheimnisvolle Frauengestalt, die als Vorbotin des Todes gilt. Was steckt hinter der jahrhundertealten Legende der Weißen Frau?",
+    "coordinates": [
+      52.517,
+      13.402
+    ],
+    "link": "https://brandenburgsdunklegeheimnisse.de/2026/11/26/die-weisse-frau/"
   }
 ]
